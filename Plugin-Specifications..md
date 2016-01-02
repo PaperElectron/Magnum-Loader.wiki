@@ -1,0 +1,1 @@
+### Magnum Loader Plugin Specs.
